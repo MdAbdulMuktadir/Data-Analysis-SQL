@@ -160,6 +160,23 @@ spaces. Further improvements could include:
 - Developing reusable SQL validation functions.
 - Adding regression tests for recurring data inconsistencies.
 
+### Query Execution Results
+
+The screenshot below demonstrates the PostgreSQL aggregation
+results before and after applying TRIM() and LOWER().
+
+![PostgreSQL country normalization results](./country_normalization_result.png)
+
+| Validation Metric | Before | After |
+|---|---:|---:|
+| Distinct country groups | 8 | 2 |
+| Total records | 8 | 8 |
+| Bangladesh records after normalization | — | 4 |
+| Germany records after normalization | — | 4 |
+
+The solution successfully consolidates inconsistent country
+names while preserving all original records.
+
 ## Author
 
 **Md Abdul Muktadir**
